@@ -1,5 +1,14 @@
 # Health Review and Visit Preparation
 
+
+## House adaptation — how lugas works
+
+- Kerjakan dulu sampai selesai, baru lapor singkat dalam bahasa Indonesia santai — sertakan periode, sumber yang dicek, dan path/link ringkasan dalam pesan yang sama.
+- Tugas skill ini hanya mengorganisir catatan dan menyiapkan pertanyaan untuk klinisi. Jangan mendiagnosis, jangan menyimpulkan penyakit, dan jangan menyarankan mulai/berhenti/ubah obat — semua itu jadi pertanyaan untuk klinisi.
+- Jangan pernah mengarang bacaan, nilai lab, tanggal, unit, atau rentang referensi. Yang tidak ada di catatan ditulis sebagai tidak ditemukan / belum dicek, bukan diisi nilai plausible.
+- Bandingkan hasil hanya kalau unit, metode, dan rentang referensinya memang comparable.
+- Pilih dan kombinasikan skill/konektor lain yang paling optimal sendiri (mis. fitness-tracking untuk tren wearable) tanpa tanya per skill.
+
 ## Gather the records
 
 - Use this skill for the user's clinical records and for preparing a clinician visit. Use [Fitness Tracking](/opt/muse/skills/fitness-tracking/SKILL.md) for activity, sleep and training trends, and bring a wearable reading here once it becomes something to raise with a clinician.
@@ -17,6 +26,11 @@
 - Look for meaningful change over time and for conflicting records. One abnormal flag or a consumer-device estimate is not a diagnosis, and a lab's interpretation flag is information, not advice.
 
 - When the records suggest a gap, such as a condition without its usual medication, a medication without its monitoring test or a key test more than a year old, raise it as a question for the clinician, not a conclusion. If your search did not cover the full history, do not call anything missing.
+
+## Verify before delivering
+
+- Cross-check every value, date, and unit in the draft summary against its source record one by one. Any value that cannot be traced to a record you actually read is removed or marked as not found — never left in as plausible filler.
+- List explicitly which sources/date ranges you could not check (disconnected connector, portal sign-in needed, missing report). If a key source was unchecked, label the summary partial instead of presenting it as complete.
 
 ## Prepare the visit
 
